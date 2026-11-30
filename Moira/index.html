@@ -87,40 +87,14 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<a href="#" class="image left"><img src="images/icon-mo.png" alt="" /></a>
 							<div class="inner">
 								<h2>About</h2>
-								<p>Moira is a Motorola 68k CPU emulator with
-									high emulation accuracy, both functionally and temporally. Moira emulates the 680x0 family up to the 68040, including the EC and LC variants. It also supports the external 68881 and 68882 coprocessors for the 68020 and 68030.
+								<p>Moira is a Motorola 68k CPU emulator with high emulation accuracy, both
+									functionally and temporally. It emulates the 680x0 family up to the 68040,
+									including the EC and LC variants, as well as the 68881 and 68882 floating-point
+									coprocessors that can be connected to the 68020 and 68030. Moira is written in
+									modern C++ (C++20) and has no external dependencies. It is the CPU core of
+									<a href="../vAmiga/index.html">vAmiga</a>, a high-precision emulator for the
+									Commodore Amiga.
 								</p>
-							</div>
-						</div>
-
-						<!-- Feature matrix -->
-						<div class="box post small">
-							<!-- <h2>Supported Models</h2> -->
-							<div style="overflow-x: auto;">
-								<table class="default" style="text-align: center;">
-									<thead>
-										<tr>
-											<th>Model</th>
-											<th style="text-align: center;">Cycle&#8209;exact</th>
-											<th style="text-align: center;">Loop mode</th>
-											<th style="text-align: center;">I&#8209;Cache</th>
-											<th style="text-align: center;">D&#8209;Cache</th>
-											<th style="text-align: center;">FPU</th>
-											<th style="text-align: center;">MMU</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr><td style="text-align: left;"><b>68000</b></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68010</b></td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68EC020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68EC030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td><i class="icon solid fa-check"></i></td></tr>
-										<tr><td style="text-align: left;"><b>68EC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-										<tr><td style="text-align: left;"><b>68LC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td></tr>
-										<tr><td style="text-align: left;"><b>68040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Built-in</td><td><i class="icon solid fa-check"></i></td></tr>
-									</tbody>
-								</table>
 							</div>
 						</div>
 					</div>
@@ -135,10 +109,41 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Issues</a>
 								<a href="https://github.com/dirkwhoffmann/Moira/discussions"
 								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Discussions</a>
-								<a href="docs/index.html"class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Documentation</a>
+								<a href="docs/index.html" class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Documentation</a>
 
 							</section>
 						</div>
+					</div>
+				</div>
+
+				<!-- Feature matrix -->
+				<div class="box post small">
+					<!-- <h2>Supported Models</h2> -->
+					<div style="overflow-x: auto;">
+						<table class="default" style="text-align: center;">
+							<thead>
+								<tr>
+									<th>Model</th>
+									<th style="text-align: center;">Cycle&#8209;exact</th>
+									<th style="text-align: center;">Loop mode</th>
+									<th style="text-align: center;">I&#8209;Cache</th>
+									<th style="text-align: center;">D&#8209;Cache</th>
+									<th style="text-align: center;">FPU</th>
+									<th style="text-align: center;">MMU</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr><td style="text-align: left;"><b>68000</b></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68010</b></td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68EC020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68EC030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td><i class="icon solid fa-check"></i></td></tr>
+								<tr><td style="text-align: left;"><b>68EC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>68LC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td></tr>
+								<tr><td style="text-align: left;"><b>68040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Built-in</td><td><i class="icon solid fa-check"></i></td></tr>
+							</tbody>
+						</table>
 					</div>
 				</div>
 
@@ -221,13 +226,14 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 						</div>
 					</section>
 
-					<!-- C++ -->
+					<!-- API -->
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
-							<span class="icon solid fa-code"></span><h3>Modern C++</h3>
-							<p>Plain C++20 without external dependencies. Your system plugs in through a
-								small set of delegate functions for memory accesses and events, either
-								virtual or resolved at compile time.</p>
+							<span class="icon solid fa-code"></span><h3>Flexible API</h3>
+							<p>Your system connects through a small set of functions for memory accesses
+								and events. Override them as virtual functions in a subclass, or define them
+								directly to avoid the cost of virtual calls. A single option switches between
+								the two.</p>
 						</div>
 					</section>
 
