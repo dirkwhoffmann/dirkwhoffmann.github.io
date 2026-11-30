@@ -20,7 +20,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		<div id="header">
 			
 			<!-- Logo -->
-			<h1><a href="index.html" id="logo">Dirk W. Hoffmann<em> { Moira }</em></a></h1>
+			<h1><a href="index.html" id="logo">Dirk W. Hoffmann<em> { Moira 68k }</em></a></h1>
 			
 			<!-- Nav -->
 			<nav id="nav">
@@ -60,7 +60,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 			<div class="container">
 				<header class="major">
 					<h2>Welcome to the world of virtual silicon!</h2>
-					<p>Say Hello to Moira</p>
+					<p>Say Hello to Moira 68k</p>
 				</header>
 			</div>
 		</section>
@@ -74,7 +74,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<a href="#" class="image left"><img src="images/icon-mo.png" alt="" /></a>
 							<div class="inner">
 								<h2>About</h2>
-								<p>Moira is a Motorola 68000, 68010, 680EC20, and 68020 emulator with
+								<p>Moira is a Motorola 68k CPU emulator with
 									high emulation accuracy, both functionally and temporally. It was designed
 									for Amiga emulation which does not only require exact cycle counts, but
 									memory accesses being performed at the proper DMA cycles.
@@ -83,17 +83,17 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 						</div>
 						
 						<div class="box post small">
-							<a href="#" class="image left"><img src="images/cpp.png" alt="" /></a>
+							<a href="#" class="image left"><img src="images/icon-mo.png" alt="" /></a>
 							<div class="inner">
-								<h2>Portability</h2>
-								<p>Moira can be compiled on all major platforms (Linux, macOS, Windows) with
-									a standard C++20 complient compiler such as GCC, Clang, or MSVC. The
-									source code is compatible with WebAssembly, too, which makes Moira a
-									first-class candidate for being used in web-based applications.
-								</p>
+								<h2>Capabilities</h2>
+								<p>Moira emulates the 680x0 family, up to the 68040, 
+								including their EC and LC variant. It emulates the build
+								in FPU of the 68040 as well as the external 68881 and 68882
+								coprocessors that can be combined with the 68020 and 68030.
+								can </p>
 							</div>
 						</div>
-						
+
 						<div class="box post small">
 							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
 							<div class="inner">
@@ -105,7 +105,63 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 								</p>
 							</div>
 						</div>
-						
+
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
+							<div class="inner">
+								<h2>Disassembler</h2>
+								<p>The architecture of Moira is geared towards high emulation speed. To achieve
+									this goal, the emulator makes extensive use of templates. Moira even surpasses
+									the emulation speed of Musashi, which belongs to the fastest M68k emulators ever
+									developed.
+								</p>
+							</div>
+						</div>
+
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
+							<div class="inner">
+								<h2>Debugger</h2>
+								<p>Moira features a rich CPU debugger. Breakpoints, watchpoints, catchpoints, single-stepping,
+								and an instruction log are built right into the CPU.
+								</p>
+							</div>
+						</div>
+
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
+							<div class="inner">
+								<h2>Disassembler</h2>
+								<p>The built-in disassembler covers all models and the FPU, in Motorola or MIT syntax. Additional
+								styles reproduce the output of Musashi, UAE, and GNU binutils. The disassembler utilizes template-based string
+								writers build for speed, just as the rest of the core.
+								</p>
+							</div>
+						</div>
+
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
+							<div class="inner">
+								<h2>Adapters</h2>
+								<p>Already using Musashi? The adapter implements Musashi's C API on top of
+								Moira. Relink your project and keep your code. Compatibility modes can
+								mimic the behavior of Musashi, UAE, or MAME.
+								</p>
+							</div>
+						</div>
+
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/cpp.png" alt="" /></a>
+							<div class="inner">
+								<h2>Language</h2>
+								<p>Moira can be compiled on all major platforms (Linux, macOS, Windows) with
+									a standard C++20 complient compiler such as GCC, Clang, or MSVC. The
+									source code is compatible with WebAssembly, too, which makes Moira a
+									first-class candidate for being used in web-based applications.
+								</p>
+							</div>
+						</div>
+							
 						<div class="box post small">
 							<a href="#" class="image left"><img src="images/mit.png" alt="" /></a>
 							<div class="inner">
