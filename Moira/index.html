@@ -4,25 +4,15 @@ Arcana by HTML5 UP
 html5up.net | @ajlkn
 Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 
 <head>
-	<!-- <title>Arcana by HTML5 UP</title> -->
+	<title>Moira 68k</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css" />
 
-<style>
-		/* Model chips */
-		.models { text-align: center; }
-		.models .chip {
-			display: inline-block; margin: 0.25em; padding: 0.35em 0.9em;
-			border: solid 1px rgba(0, 0, 0, 0.15); border-radius: 4px;
-			font-weight: 600; white-space: nowrap;
-		}
-		.models .chip.fpu { border-style: dashed; }
-		.models .legend { margin-top: 1em; font-size: 0.9em; opacity: 0.7; }
-
+	<style>
 		/* Feature tiles */
 		.features > section { margin-bottom: 2em; }
 		.feature { height: 100%; margin-bottom: 0; }
@@ -33,9 +23,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		.feature h3 { display: inline-block; vertical-align: top; margin: 0.3em 0 0.5em 0; }
 		.feature p { margin-bottom: 0; }
 
-		/* Resource buttons */
-		.resources { text-align: center; }
-		.resources .button { margin: 0.25em; }
 	</style>
 </head>
 
@@ -114,51 +101,56 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 									<thead>
 										<tr>
 											<th>Model</th>
-											<th style="text-align: center;">Cycle exact</th>
+											<th style="text-align: center;">Cycle&#8209;exact</th>
 											<th style="text-align: center;">Loop mode</th>
 											<th style="text-align: center;">I&#8209;Cache</th>
 											<th style="text-align: center;">D&#8209;Cache</th>
 											<th style="text-align: center;">FPU</th>
 											<th style="text-align: center;">MMU</th>
-											<th style="text-align: center;">Bus error</th>
 										</tr>
 									</thead>
 									<tbody>
-										<tr><td style="text-align: left;"><b>68000</b></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Abort</td></tr>
-										<tr><td style="text-align: left;"><b>68010</b></td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Continue</td></tr>
-										<tr><td style="text-align: left;"><b>68EC020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68EC030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68EC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68LC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
-										<tr><td style="text-align: left;"><b>68040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Built-in</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68000</b></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68010</b></td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68EC020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68EC030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td><i class="icon solid fa-check"></i></td></tr>
+										<tr><td style="text-align: left;"><b>68EC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+										<tr><td style="text-align: left;"><b>68LC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td></tr>
+										<tr><td style="text-align: left;"><b>68040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Built-in</td><td><i class="icon solid fa-check"></i></td></tr>
 									</tbody>
 								</table>
 							</div>
 						</div>
+					</div>
 
-		<!-- Features -->
-		<!--<section class="wrapper style1">-->
-		<h2>Highlights</h2>
-			<div class="container">
+					<div class="col-3 col-12-narrower">
+						<div id="sidebar">
+							<section>
+								<h2>Resources</h2>
+								<a href="https://github.com/dirkwhoffmann/Moira"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Code</a>
+								<a href="https://github.com/dirkwhoffmann/Moira/issues"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Issues</a>
+								<a href="https://github.com/dirkwhoffmann/Moira/discussions"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Discussions</a>
+								<a href="docs/index.html"class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Documentation</a>
+
+							</section>
+						</div>
+					</div>
+				</div>
+
+				<!-- Highlights -->
+				<h2>Highlights</h2>
 				<div class="row features">
 
 					<!-- Accuracy -->
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-bullseye"></span><h3>Accuracy</h3>
-							<p>Moira was designed for Amiga emulation which does not only require exact cycle counts, but memory accesses being performed at the proper DMA cycles. Address errors and bus errors produce the stack frames of the real CPU.</p>
-						</div>
-					</section>
-
-					<!-- Testing -->
-					<section class="col-4 col-6-narrower col-12-mobile">
-						<div class="box post feature">
-							<span class="icon solid fa-check-double"></span><h3>Tested</h3>
-							<p>Moira is checked against MAME, UAE, and Musashi with randomized tests,
-								the SingleStepTests, and cputester. Where the references disagree,
-								recordings from real hardware decide.</p>
+							<p>Moira was designed for Amiga emulation, which requires not only exact cycle counts, but also memory accesses at the proper DMA cycles. Address errors and bus errors produce the stack frames of the real CPU.</p>
 						</div>
 					</section>
 
@@ -169,6 +161,24 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<p>Instruction handlers are generated from C++ templates, one per opcode
 								variant and CPU core. Moira outperforms Musashi, one of the fastest
 								68k emulators ever written.</p>
+						</div>
+					</section>
+
+					<!-- Disassembler -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-terminal"></span><h3>Disassembler</h3>
+							<p>Covers all models and the FPU, in Motorola or MIT syntax. Additional
+								styles reproduce the output of Musashi, UAE, and GNU binutils.</p>
+						</div>
+					</section>
+
+					<!-- Debugger -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bug"></span><h3>Debugger</h3>
+							<p>Breakpoints, watchpoints, catchpoints, software traps, single-stepping,
+								and an instruction log are built right into the CPU.</p>
 						</div>
 					</section>
 
@@ -188,24 +198,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<span class="icon solid fa-memory"></span><h3>MMU</h3>
 							<p>The memory management units of the 68030 and the 68040, including the
 								address translation caches and the transparent translation registers.</p>
-						</div>
-					</section>
-
-					<!-- Debugger -->
-					<section class="col-4 col-6-narrower col-12-mobile">
-						<div class="box post feature">
-							<span class="icon solid fa-bug"></span><h3>Debugger</h3>
-							<p>Breakpoints, watchpoints, catchpoints, software traps, single-stepping,
-								and an instruction log are built right into the CPU.</p>
-						</div>
-					</section>
-
-					<!-- Disassembler -->
-					<section class="col-4 col-6-narrower col-12-mobile">
-						<div class="box post feature">
-							<span class="icon solid fa-terminal"></span><h3>Disassembler</h3>
-							<p>Covers all models and the FPU, in Motorola or MIT syntax. Additional
-								styles reproduce the output of Musashi, UAE, and GNU binutils.</p>
 						</div>
 					</section>
 
@@ -259,17 +251,15 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					</section>
 				</div>
 			</div>
-		<!-- </section>-->
-
 		</section>
 		
 		<!-- Screenshot -->
 		<section class="wrapper style1">
 			<div class="container">
 				<div class="row">
-					<center>
+					<div style="text-align: center;">
 						<img src="images/cpuPanel.jpg" alt="Screenshot" width="100%"/>
-					</center>
+					</div>
 				</div>
 			</div>
 		</section>
