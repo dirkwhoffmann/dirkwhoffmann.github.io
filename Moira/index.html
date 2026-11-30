@@ -18,8 +18,12 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		.feature { height: 100%; margin-bottom: 0; }
 		.feature .icon:before {
 			display: inline-block; width: 1.5em;
-			font-size: 1.75em; color: #e97770;
+			font-size: 1.75em;
 		}
+		/* Darker versions of the logo colors (B7B8DA, CBA5B9, A7B9CF), three tiles each */
+		.features > section:nth-child(-n+3) .icon:before { color: #7E80BD; }
+		.features > section:nth-child(n+4):nth-child(-n+6) .icon:before { color: #AB6E8E; }
+		.features > section:nth-child(n+7) .icon:before { color: #6F8CB0; }
 		.feature h3 { display: inline-block; vertical-align: top; margin: 0.3em 0 0.5em 0; }
 		.feature p { margin-bottom: 0; }
 
@@ -151,7 +155,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-bullseye"></span><h3>Accuracy</h3>
-							<p>Moira was designed for Amiga emulation, which requires not only exact cycle counts, but also memory accesses at the proper DMA cycles. Address errors and bus errors produce the stack frames of the real CPU.</p>
+							<p>Moira was originally designed for Amiga emulation, which requires not only exact cycle counts, but also memory accesses at the proper DMA cycles. Address errors and bus errors produce the stack frames of the real CPU.</p>
 						</div>
 					</section>
 
@@ -159,9 +163,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-tachometer-alt"></span><h3>Speed</h3>
-							<p>Instruction handlers are generated from C++ templates, one per opcode
-								variant and CPU core. Moira outperforms Musashi, one of the fastest
-								68k emulators ever written.</p>
+							<p>Instruction handlers are generated from C++ templates, one per opcode variant and CPU core. Moira outperforms Musashi, one of the fastest 68k emulators ever written.</p>
 						</div>
 					</section>
 
@@ -169,8 +171,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-terminal"></span><h3>Disassembler</h3>
-							<p>Covers all models and the FPU, in Motorola or MIT syntax. Additional
-								styles reproduce the output of Musashi, UAE, and GNU binutils.</p>
+							<p>The built-in disassembler covers all models and the FPU, in Motorola or MIT syntax. Additional styles reproduce the output of Musashi, UAE, and GNU binutils.</p>
 						</div>
 					</section>
 
@@ -178,8 +179,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-bug"></span><h3>Debugger</h3>
-							<p>Breakpoints, watchpoints, catchpoints, software traps, single-stepping,
-								and an instruction log are built right into the CPU.</p>
+							<p>Breakpoints, watchpoints, catchpoints, software traps, single-stepping, and an instruction log are built right into the CPU.</p>
 						</div>
 					</section>
 
@@ -187,9 +187,8 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-calculator"></span><h3>FPU</h3>
-							<p>The 68881, the 68882, and the FPU of the 68040, including the
-								transcendental functions. All arithmetic runs on Moira's own 80-bit
-								implementation, so results are identical on every host.</p>
+							<p>Moira emulates the 68881, the 68882, and the FPU of the 68040, including the
+								transcendental functions. All arithmetic runs on Moira's own 80-bit implementation, so results are identical on every host.</p>
 						</div>
 					</section>
 
@@ -198,9 +197,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-save"></span><h3>Snapshots</h3>
-							<p>Save, restore, and clone the complete CPU state with a few lines of code.
-								Snapshots are host-independent, and checksums compare two CPUs in an
-								instant.</p>
+							<p>Save, restore, and clone the complete CPU state with a few lines of code. Snapshots are host-independent, and checksums compare two CPUs in an instant.</p>
 						</div>
 					</section>
 
@@ -208,9 +205,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-plug"></span><h3>Musashi Adapter</h3>
-							<p>Already using Musashi? The adapter implements Musashi's C API on top of
-								Moira. Relink your project and keep your code. Compatibility modes can
-								mimic the behavior of Musashi, UAE, or MAME.</p>
+							<p>Already using Musashi? The adapter implements Musashi's C API on top of Moira. Relink your project and keep your code. Compatibility modes can mimic the behavior of Musashi, UAE, or MAME.</p>
 						</div>
 					</section>
 
@@ -218,10 +213,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-code"></span><h3>Flexible API</h3>
-							<p>Your system connects through a small set of functions for memory accesses
-								and events. Override them as virtual functions in a subclass, or define them
-								directly to avoid the cost of virtual calls. A single option switches between
-								the two.</p>
+							<p>Your system connects through a small set of functions for memory accesses and events. Override them as virtual functions in a subclass, or define them directly to avoid the cost of virtual calls. A single option switches between the two.</p>
 						</div>
 					</section>
 
@@ -229,9 +221,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 					<section class="col-4 col-6-narrower col-12-mobile">
 						<div class="box post feature">
 							<span class="icon solid fa-globe"></span><h3>Portable</h3>
-							<p>Builds with Clang, GCC, and MSVC on macOS, Linux, and Windows. Moira
-								compiles to WebAssembly, too, which makes it a first-class choice for
-								emulators running in the browser.</p>
+							<p>Builds with Clang, GCC, and MSVC on macOS, Linux, and Windows. Moira compiles to WebAssembly, too, which makes it a first-class choice for emulators running in the browser.</p>
 						</div>
 					</section>
 
@@ -266,7 +256,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 				<a href="https://github.com/dirkwhoffmann" class="icon brands fa-github"><span class="label">GitHub</span></a>
 			</li>
 			<li>
-				<a href="https://www.youtube.com/channel/UCk9tUTMPMSQdxhKeeJRpNAA" class="icon brands fa-youtube"><span class="label">Youtube</span></a>
+				<a href="https://www.youtube.com/channel/UCk9tUTMPMSQdxhKeeJRpNAA" class="icon brands fa-youtube"><span class="label">YouTube</span></a>
 			</li>	
 			<li>
 				<a href="https://de.wikipedia.org/wiki/Dirk_Hoffmann" class="icon brands fa-wikipedia-w"><span class="label">Wikipedia</span></a>
