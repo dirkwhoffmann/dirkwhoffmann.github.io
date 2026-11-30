@@ -11,6 +11,32 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css" />
+
+<style>
+		/* Model chips */
+		.models { text-align: center; }
+		.models .chip {
+			display: inline-block; margin: 0.25em; padding: 0.35em 0.9em;
+			border: solid 1px rgba(0, 0, 0, 0.15); border-radius: 4px;
+			font-weight: 600; white-space: nowrap;
+		}
+		.models .chip.fpu { border-style: dashed; }
+		.models .legend { margin-top: 1em; font-size: 0.9em; opacity: 0.7; }
+
+		/* Feature tiles */
+		.features > section { margin-bottom: 2em; }
+		.feature { height: 100%; margin-bottom: 0; }
+		.feature .icon:before {
+			display: inline-block; width: 1.5em;
+			font-size: 1.75em; color: #e97770;
+		}
+		.feature h3 { display: inline-block; vertical-align: top; margin: 0.3em 0 0.5em 0; }
+		.feature p { margin-bottom: 0; }
+
+		/* Resource buttons */
+		.resources { text-align: center; }
+		.resources .button { margin: 0.25em; }
+	</style>
 </head>
 
 <body class="is-preload">
@@ -75,121 +101,166 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<div class="inner">
 								<h2>About</h2>
 								<p>Moira is a Motorola 68k CPU emulator with
-									high emulation accuracy, both functionally and temporally. It was designed
-									for Amiga emulation which does not only require exact cycle counts, but
-									memory accesses being performed at the proper DMA cycles.
-								</p>
-							</div>
-						</div>
-						
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/icon-mo.png" alt="" /></a>
-							<div class="inner">
-								<h2>Capabilities</h2>
-								<p>Moira emulates the 680x0 family, up to the 68040, 
-								including their EC and LC variant. It emulates the build
-								in FPU of the 68040 as well as the external 68881 and 68882
-								coprocessors that can be combined with the 68020 and 68030.
-								can </p>
-							</div>
-						</div>
-
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Speed</h2>
-								<p>The architecture of Moira is geared towards high emulation speed. To achieve
-									this goal, the emulator makes extensive use of templates. Moira even surpasses
-									the emulation speed of Musashi, which belongs to the fastest M68k emulators ever
-									developed.
+									high emulation accuracy, both functionally and temporally. Moira emulates the 680x0 family up to the 68040, including the EC and LC variants. It also supports the external 68881 and 68882 coprocessors for the 68020 and 68030.
 								</p>
 							</div>
 						</div>
 
+						<!-- Feature matrix -->
 						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Disassembler</h2>
-								<p>The architecture of Moira is geared towards high emulation speed. To achieve
-									this goal, the emulator makes extensive use of templates. Moira even surpasses
-									the emulation speed of Musashi, which belongs to the fastest M68k emulators ever
-									developed.
-								</p>
+							<!-- <h2>Supported Models</h2> -->
+							<div style="overflow-x: auto;">
+								<table class="default" style="text-align: center;">
+									<thead>
+										<tr>
+											<th>Model</th>
+											<th style="text-align: center;">Cycle exact</th>
+											<th style="text-align: center;">Loop mode</th>
+											<th style="text-align: center;">I&#8209;Cache</th>
+											<th style="text-align: center;">D&#8209;Cache</th>
+											<th style="text-align: center;">FPU</th>
+											<th style="text-align: center;">MMU</th>
+											<th style="text-align: center;">Bus error</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr><td style="text-align: left;"><b>68000</b></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Abort</td></tr>
+										<tr><td style="text-align: left;"><b>68010</b></td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Continue</td></tr>
+										<tr><td style="text-align: left;"><b>68EC020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68020</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>–</td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68EC030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td>–</td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68030</b></td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td><td style="white-space: nowrap;">68881 / 68882</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68EC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68LC040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
+										<tr><td style="text-align: left;"><b>68040</b></td><td>–</td><td>–</td><td>–</td><td>–</td><td>Built-in</td><td><i class="icon solid fa-check"></i></td><td>Restart</td></tr>
+									</tbody>
+								</table>
 							</div>
 						</div>
 
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Debugger</h2>
-								<p>Moira features a rich CPU debugger. Breakpoints, watchpoints, catchpoints, single-stepping,
-								and an instruction log are built right into the CPU.
-								</p>
-							</div>
-						</div>
+		<!-- Features -->
+		<!--<section class="wrapper style1">-->
+		<h2>Highlights</h2>
+			<div class="container">
+				<div class="row features">
 
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Disassembler</h2>
-								<p>The built-in disassembler covers all models and the FPU, in Motorola or MIT syntax. Additional
-								styles reproduce the output of Musashi, UAE, and GNU binutils. The disassembler utilizes template-based string
-								writers build for speed, just as the rest of the core.
-								</p>
-							</div>
+					<!-- Accuracy -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bullseye"></span><h3>Accuracy</h3>
+							<p>Moira was designed for Amiga emulation which does not only require exact cycle counts, but memory accesses being performed at the proper DMA cycles. Address errors and bus errors produce the stack frames of the real CPU.</p>
 						</div>
+					</section>
 
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Adapters</h2>
-								<p>Already using Musashi? The adapter implements Musashi's C API on top of
+					<!-- Testing -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-check-double"></span><h3>Tested</h3>
+							<p>Moira is checked against MAME, UAE, and Musashi with randomized tests,
+								the SingleStepTests, and cputester. Where the references disagree,
+								recordings from real hardware decide.</p>
+						</div>
+					</section>
+
+					<!-- Speed -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-tachometer-alt"></span><h3>Speed</h3>
+							<p>Instruction handlers are generated from C++ templates, one per opcode
+								variant and CPU core. Moira outperforms Musashi, one of the fastest
+								68k emulators ever written.</p>
+						</div>
+					</section>
+
+					<!-- FPU -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-calculator"></span><h3>FPU</h3>
+							<p>The 68881, the 68882, and the FPU of the 68040, including the
+								transcendental functions. All arithmetic runs on Moira's own 80-bit
+								implementation, so results are identical on every host.</p>
+						</div>
+					</section>
+
+					<!-- MMU -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-memory"></span><h3>MMU</h3>
+							<p>The memory management units of the 68030 and the 68040, including the
+								address translation caches and the transparent translation registers.</p>
+						</div>
+					</section>
+
+					<!-- Debugger -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bug"></span><h3>Debugger</h3>
+							<p>Breakpoints, watchpoints, catchpoints, software traps, single-stepping,
+								and an instruction log are built right into the CPU.</p>
+						</div>
+					</section>
+
+					<!-- Disassembler -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-terminal"></span><h3>Disassembler</h3>
+							<p>Covers all models and the FPU, in Motorola or MIT syntax. Additional
+								styles reproduce the output of Musashi, UAE, and GNU binutils.</p>
+						</div>
+					</section>
+
+					<!-- Snapshots -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-save"></span><h3>Snapshots</h3>
+							<p>Save, restore, and clone the complete CPU state with a few lines of code.
+								Snapshots are host-independent, and checksums compare two CPUs in an
+								instant.</p>
+						</div>
+					</section>
+
+					<!-- Musashi adapter -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-plug"></span><h3>Musashi Adapter</h3>
+							<p>Already using Musashi? The adapter implements Musashi's C API on top of
 								Moira. Relink your project and keep your code. Compatibility modes can
-								mimic the behavior of Musashi, UAE, or MAME.
-								</p>
-							</div>
+								mimic the behavior of Musashi, UAE, or MAME.</p>
 						</div>
+					</section>
 
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/cpp.png" alt="" /></a>
-							<div class="inner">
-								<h2>Language</h2>
-								<p>Moira can be compiled on all major platforms (Linux, macOS, Windows) with
-									a standard C++20 complient compiler such as GCC, Clang, or MSVC. The
-									source code is compatible with WebAssembly, too, which makes Moira a
-									first-class candidate for being used in web-based applications.
-								</p>
-							</div>
+					<!-- C++ -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-code"></span><h3>Modern C++</h3>
+							<p>Plain C++20 without external dependencies. Your system plugs in through a
+								small set of delegate functions for memory accesses and events, either
+								virtual or resolved at compile time.</p>
 						</div>
-							
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/mit.png" alt="" /></a>
-							<div class="inner">
-								<h2>License</h2>
-								<p>The source code of the core emulator is open-source and published under the
-									terms of the MIT License.
-								</p>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-3 col-12-narrower">
-						<div id="sidebar">
-							<section>
-								<h2>Resources</h2>
-								<a href="https://github.com/dirkwhoffmann/Moira"
-								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Code</a>
-								<a href="https://github.com/dirkwhoffmann/Moira/issues"
-								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Issues</a>
-								<a href="https://github.com/dirkwhoffmann/Moira/discussions"
-								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Discussions</a>
-								<a href="docs/index.html"class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Documentation</a>
+					</section>
 
-							</section>
+					<!-- Portability -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-globe"></span><h3>Portable</h3>
+							<p>Builds with Clang, GCC, and MSVC on macOS, Linux, and Windows. Moira
+								compiles to WebAssembly, too, which makes it a first-class choice for
+								emulators running in the browser.</p>
 						</div>
-					</div>
+					</section>
+
+					<!-- License -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-balance-scale"></span><h3>MIT License</h3>
+							<p>Moira is open source and published under the terms of the MIT License.
+								Use it in free and commercial projects alike.</p>
+						</div>
+					</section>
 				</div>
 			</div>
+		<!-- </section>-->
+
 		</section>
 		
 		<!-- Screenshot -->
