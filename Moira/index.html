@@ -26,6 +26,9 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		.features > section:nth-child(n+7) .icon:before { color: #6F8CB0; }
 		.feature h3 { display: inline-block; vertical-align: top; margin: 0.3em 0 0.5em 0; }
 		.feature p { margin-bottom: 0; }
+		/* No spacing below the last row of tiles */
+		.features > section:nth-last-child(-n+3),
+		.features > section:nth-last-child(-n+3) .box.post { margin-bottom: 0; }
 
 	</style>
 </head>
@@ -230,7 +233,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		</section>
 		
 		<!-- Screenshot -->
-		<section class="wrapper style1">
+		<section class="wrapper style1" style="padding-top: 0;">
 			<div class="container">
 				<div class="row">
 					<div style="text-align: center;">
