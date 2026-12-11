@@ -4,44 +4,43 @@ Arcana by HTML5 UP
 html5up.net | @ajlkn
 Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 
 <head>
+	<title>Peddle 65xx</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	
-	<!-- Page title -->
-	<title>Peddle – High-Accuracy 6502, 6507 & 6510 CPU Emulator</title>
-	
-	<!-- SEO meta description -->
-	<meta name="description" content="Peddle is a MOS Technology 6502, 6507, and 6510 emulator with high functional and temporal accuracy. Designed for C64 emulation, Peddle runs at high speed at the micro-instruction level and is portable across Linux, macOS, Windows, and WebAssembly." />
-	
-	<!-- Keywords (optional, less important nowadays) -->
-	<meta name="keywords" content="Peddle, 6502 emulator, 6510 emulator, 6507 emulator, Commodore 64, C64 CPU emulator, cycle-accurate emulator, C++20 emulator, WebAssembly emulator, retro computing" />
-	
-	<!-- Open Graph (for social sharing) -->
-	<meta property="og:title" content="Peddle – High-Accuracy 6502, 6507 & 6510 CPU Emulator" />
-	<meta property="og:description" content="Peddle is a MOS Technology 6502, 6507, and 6510 emulator with high functional precision and cycle-accurate timing, compatible with major platforms and WebAssembly." />
+	<meta name="description" content="Peddle is a cycle-exact emulator of the MOS 6502, 6507, 6510 and 8502, written in C++20 and published under the MIT License. It is the CPU core of VirtualC64." />
+
+	<!-- Open Graph and Twitter Card (for social sharing) -->
+	<meta property="og:title" content="Peddle 65xx" />
+	<meta property="og:description" content="A cycle-exact emulator of the MOS 6502, 6507, 6510 and 8502, written in C++20 and published under the MIT License." />
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://dirkwhoffmann.github.io/peddle/" />
-	<meta property="og:image" content="https://dirkwhoffmann.github.io/peddle/images/preview.jpg" />
-	
-	<!-- Twitter Card -->
+	<meta property="og:url" content="https://dirkwhoffmann.github.io/Peddle/" />
+	<meta property="og:image" content="https://dirkwhoffmann.github.io/Peddle/images/preview.jpg" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Peddle – High-Accuracy 6502, 6507 & 6510 CPU Emulator" />
-	<meta name="twitter:description" content="Peddle is a MOS Technology 6502, 6507, and 6510 emulator with high functional precision and cycle-accurate timing, compatible with major platforms and WebAssembly." />
-	<meta name="twitter:image" content="https://dirkwhoffmann.github.io/peddle/images/preview.jpg" />
-	
-	<!-- Stylesheets -->
-	<link rel="stylesheet" href="assets/css/main.css" />
-</head>
 
-
-<head>
-	<!-- <title>Arcana by HTML5 UP</title> -->
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css" />
+
+	<style>
+		/* Feature tiles */
+		.features > section { margin-bottom: 2em; }
+		.feature { height: 100%; margin-bottom: 0; }
+		.feature .icon:before {
+			display: inline-block; width: 1.5em;
+			font-size: 1.75em;
+		}
+		/* Colors of the logo (red chip, gray gear), three tiles each */
+		.features > section:nth-child(-n+3) .icon:before { color: #A3302E; }
+		.features > section:nth-child(n+4):nth-child(-n+6) .icon:before { color: #6E6A78; }
+		.features > section:nth-child(n+7) .icon:before { color: #7A1F1F; }
+		.feature h3 { display: inline-block; vertical-align: top; margin: 0.3em 0 0.5em 0; }
+		.feature p { margin-bottom: 0; }
+		/* No spacing below the last row of tiles */
+		.features > section:nth-last-child(-n+3),
+		.features > section:nth-last-child(-n+3) .box.post { margin-bottom: 0; }
+
+	</style>
 </head>
 
 <body class="is-preload">
@@ -51,7 +50,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		<div id="header">
 			
 			<!-- Logo -->
-			<h1><a href="index.html" id="logo">Dirk W. Hoffmann<em> { Peddle }</em></a></h1>
+			<h1><a href="index.html" id="logo">Dirk W. Hoffmann<em> { Peddle 65xx }</em></a></h1>
 			
 			<!-- Nav -->
 			<nav id="nav">
@@ -82,7 +81,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 		<section id="banner" style="--banner-img: url('../../images/banner.jpg');">
 			<header>
 				<h2><em>Peddle is distributed via the releases page on</em></h2>
-				<a href="https://github.com/dirkwhoffmann/Peddle/releases/" class="button">GitHub</a>
+				<a href="https://github.com/dirkwhoffmann/Peddle/releases" class="button">GitHub</a>
 			</header>
 		</section>
 		
@@ -91,7 +90,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 			<div class="container">
 				<header class="major">
 					<h2>Welcome to the world of virtual silicon!</h2>
-					<p>Say Hello to Moira</p>
+					<p>Say Hello to Peddle 65xx</p>
 				</header>
 			</div>
 		</section>
@@ -105,47 +104,12 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 							<a href="#" class="image left"><img src="images/icon-pe.png" alt="" /></a>
 							<div class="inner">
 								<h2>About</h2>
-								<p>Peddle is a MOS Technology 6502, 6507, and 6510 emulator with
-									high emulation accuracy, both functionally and temporally. It was designed
-									for C64 emulation which requires high emulation speed at the
-									micro-instruction level.
-								</p>
-							</div>
-						</div>
-						
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/cpp.png" alt="" /></a>
-							<div class="inner">
-								<h2>Portability</h2>
-								<p>Peddle can be compiled on all major platforms (Linux, macOS, Windows) with
-									a standard C++20 complient compiler such as GCC, Clang, or MSVC. Furthermore,
-									the source code is compatible with WebAssembly, which makes Peddle a
-									first-class candidate for being used in web-based applications.
-								</p>
-							</div>
-						</div>
-						
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/speed.png" alt="" /></a>
-							<div class="inner">
-								<h2>Accuracy</h2>
-								<p>Peddle is able to emulate the CPU on the instruction or micro-instruction level.
-									I.e., the CPU can be stepped one instruction or one clock cycle at a time.
-								</p>
-							</div>
-						</div>
-						
-						<div class="box post small">
-							<a href="#" class="image left"><img src="images/mit.png" alt="" /></a>
-							<div class="inner">
-								<h2>License</h2>
-								<p>The source code of the core emulator is open-source and published under the
-									terms of the MIT License.
+								<p>Peddle is a MOS Technology 6502 emulator with high emulation accuracy, both functionally and temporally. It emulates the 6502 and its variants 6507, 6510 and 8502 cycle by cycle, including all undocumented opcodes.</p><p>Peddle is written in C++20, has no external dependencies, and is published under the terms of the MIT License. It is the CPU core of <a href="../VirtualC64/index.html">VirtualC64</a>, a high-precision emulator for the Commodore 64, where it drives both the C64 and the 1541 floppy drive.
 								</p>
 							</div>
 						</div>
 					</div>
-					
+
 					<div class="col-3 col-12-narrower">
 						<div id="sidebar">
 							<section>
@@ -156,65 +120,171 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Issues</a>
 								<a href="https://github.com/dirkwhoffmann/Peddle/discussions"
 								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Discussions</a>
+								<a href="docs/index.html" class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon solid fa-book" style="margin-right: 0.25em;"></i> Documentation</a>
+
 							</section>
 						</div>
 					</div>
+				</div>
+
+				<!-- Feature matrix -->
+				<div class="box post small" style="margin-top: 2em;">
+					<!-- <h2>Supported Models</h2> -->
+					<div style="overflow-x: auto;">
+						<table class="default" style="text-align: center;">
+							<thead>
+								<tr>
+									<th>Model</th>
+									<th style="text-align: left;">Used in</th>
+									<th style="text-align: center;">Cycle&#8209;exact</th>
+									<th style="text-align: center;">Address bus</th>
+									<th style="text-align: center;">IRQ / NMI</th>
+									<th style="text-align: center;">Processor port</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr><td style="text-align: left;"><b>6502</b></td><td style="text-align: left;">Apple II, VC 20, Atari 800, BBC Micro, 1541</td><td><i class="icon solid fa-check"></i></td><td>16&nbsp;bit</td><td><i class="icon solid fa-check"></i></td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>6507</b></td><td style="text-align: left;">Atari 2600</td><td><i class="icon solid fa-check"></i></td><td>13&nbsp;bit</td><td>–</td><td>–</td></tr>
+								<tr><td style="text-align: left;"><b>6510</b></td><td style="text-align: left;">Commodore 64</td><td><i class="icon solid fa-check"></i></td><td>16&nbsp;bit</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td></tr>
+								<tr><td style="text-align: left;"><b>8502</b></td><td style="text-align: left;">Commodore 128</td><td><i class="icon solid fa-check"></i></td><td>16&nbsp;bit</td><td><i class="icon solid fa-check"></i></td><td><i class="icon solid fa-check"></i></td></tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+
+				<!-- Highlights -->
+				<h2>Highlights</h2>
+				<div class="row features">
+
+					<!-- Accuracy -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bullseye"></span><h3>Accuracy</h3>
+							<p>Peddle emulates the CPU cycle by cycle. Every cycle performs the bus access of the real chip, including all dummy reads and writes. Peddle is verified against perfect6502, a transistor-level simulation of the NMOS 6502.</p>
+						</div>
+					</section>
+
+					<!-- Undocumented Opcodes -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-microchip"></span><h3>Undocumented Opcodes</h3>
+							<p>All undocumented opcodes are emulated, including the unstable ones such as SHA, SHX, SHY and TAS. JAM opcodes halt the CPU until the next reset, like on the real chip.</p>
+						</div>
+					</section>
+
+					<!-- Interrupts -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bolt"></span><h3>Interrupts</h3>
+							<p>IRQ and NMI are detected and polled at the same points as on the real chip. Corner cases such as an NMI that takes over an IRQ or BRK sequence are emulated, as is the RDY line that lets other chips stall the CPU.</p>
+						</div>
+					</section>
+
+					<!-- Disassembler -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-terminal"></span><h3>Disassembler</h3>
+							<p>The built-in disassembler is controlled by format strings. Number formats and the layout are configurable, and labels are read from the debug files of the cc65 tool chain.</p>
+						</div>
+					</section>
+
+					<!-- Debugger -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-bug"></span><h3>Debugger</h3>
+							<p>Breakpoints, watchpoints, single-stepping, and an instruction log are built right into the CPU.</p>
+						</div>
+					</section>
+
+					<!-- Snapshots -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-save"></span><h3>Snapshots</h3>
+							<p>Save, restore, and clone the complete CPU state with a few lines of code, even in the middle of an instruction.</p>
+						</div>
+					</section>
+
+					<!-- Speed -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-tachometer-alt"></span><h3>Speed</h3>
+							<p>Designed for C64 emulation, where the CPU runs one cycle at a time, interleaved with the other chips. Each cycle is a single dispatch, and all model-specific code is generated from C++ templates.</p>
+						</div>
+					</section>
+
+					<!-- Flexible API -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-code"></span><h3>Flexible API</h3>
+							<p>Your system connects through three memory functions and a small set of optional delegates. Override them as virtual functions in a subclass, or define them directly to avoid the cost of virtual calls. A single option switches between the two.</p>
+						</div>
+					</section>
+
+					<!-- Portable -->
+					<section class="col-4 col-6-narrower col-12-mobile">
+						<div class="box post feature">
+							<span class="icon solid fa-globe"></span><h3>Portable</h3>
+							<p>Builds with Clang, GCC, and MSVC on macOS, Linux, and Windows. Peddle compiles to WebAssembly, too, which makes it a first-class choice for emulators running in the browser.</p>
+						</div>
+					</section>
+
 				</div>
 			</div>
 		</section>
 		
 		<!-- Screenshot -->
-		<section class="wrapper style1">
+		<section class="wrapper style1" style="padding-top: 0;">
 			<div class="container">
 				<div class="row">
-					<center>
-						<img src="images/cpuPanel.png" alt="Screenshot" width="80%"/>
-					</center>
+					<div style="text-align: center;">
+						<img src="images/cpuPanel.png" alt="Screenshot" width="100%"/>
+					</div>
 				</div>
 			</div>
 		</section>
-		
-		<!-- Footer -->
-		<div id="footer">
-			
-			<!-- Icons -->
-			<ul class="icons">
-				<li>
-					<a href="https://www.dirkwhoffmann.de" class="icon solid fa-graduation-cap"><span class="label">Homepage</span></a>
-				</li>
-				<li>
-					<a href="https://www.amazon.de/Dirk-W-Hoffmann/e/B004580IPU" class="icon brands fa-amazon"><span class="label">Amazon</span></a>
-				</li>
-				<li>
-					<a href="https://github.com/dirkwhoffmann" class="icon brands fa-github"><span class="label">GitHub</span></a>
-				</li>
-				<li>
-					<a href="https://www.youtube.com/channel/UCk9tUTMPMSQdxhKeeJRpNAA" class="icon brands fa-youtube"><span class="label">Youtube</span></a>
-				</li>	
-				<li>
-					<a href="https://de.wikipedia.org/wiki/Dirk_Hoffmann" class="icon brands fa-wikipedia-w"><span class="label">Wikipedia</span></a>
-				</li>
-			</ul>
-			
-			<!-- Copyright -->
-			<div class="copyright">
-				<ul class="menu">
-					<li>&copy; <a href="http://www.dirkwhoffmann.de">Dirk W. Hoffmann</a></li>
-					<li><a href="../impressum.html">Impressum</a></li>
-					<li><a href="../impressum.html">Datenschutz</a></li>
-					<li><a href="http://html5up.net">HTML5 UP</a></li>
-				</ul>
-			</div>
-		</div>
-		
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.dropotron.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-		
-	</body>
+	</div>
 	
-	</html>
+	<!-- Footer -->
+	<div id="footer">
+		
+		<!-- Icons -->
+		<ul class="icons">
+			<li>
+				<a href="https://www.dirkwhoffmann.de" class="icon solid fa-graduation-cap"><span class="label">Homepage</span></a>
+			</li>
+			<li>
+				<a href="https://www.amazon.de/Dirk-W-Hoffmann/e/B004580IPU" class="icon brands fa-amazon"><span class="label">Amazon</span></a>
+			</li>
+			<li>
+				<a href="https://github.com/dirkwhoffmann" class="icon brands fa-github"><span class="label">GitHub</span></a>
+			</li>
+			<li>
+				<a href="https://www.youtube.com/channel/UCk9tUTMPMSQdxhKeeJRpNAA" class="icon brands fa-youtube"><span class="label">YouTube</span></a>
+			</li>	
+			<li>
+				<a href="https://de.wikipedia.org/wiki/Dirk_Hoffmann" class="icon brands fa-wikipedia-w"><span class="label">Wikipedia</span></a>
+			</li>
+		</ul>
+		
+		<!-- Copyright -->
+		<div class="copyright">
+			<ul class="menu">
+				<li>&copy; <a href="http://www.dirkwhoffmann.de">Dirk W. Hoffmann</a></li>
+				<li><a href="../impressum.html">Impressum</a></li>
+				<li><a href="../impressum.html">Datenschutz</a></li>
+				<li><a href="http://html5up.net">HTML5 UP</a></li>
+			</ul>
+		</div>
+	</div>
+	
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.dropotron.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+	
+</body>
+
+</html>
