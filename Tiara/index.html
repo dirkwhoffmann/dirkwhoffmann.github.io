@@ -1,0 +1,181 @@
+<!DOCTYPE HTML>
+<!--
+	Arcana by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+	<!-- Page title -->
+	<title>Tiara – Atari 2600 64 Emulator for macOS</title>
+
+	<!-- SEO meta description -->
+	<meta name="description" content="Tiara is an Atari 2600 emulator for macOS with a strong focus on compatibility and usability." />
+
+	<!-- Keywords (optional, less important nowadays) -->
+	<meta name="keywords" content="Tiara, Atari 2600, Atari emulator, macOS, cycle-accurate emulator, retro gaming" />
+
+	<!-- Open Graph (for social sharing) -->
+	<meta property="og:title" content="Tiara – Atari 2600 Emulator for macOS" />
+	<meta property="og:description" content="Tiara is an Atari 2600 emulator for macOS with a strong focus on compatibility and usability." />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://dirkwhoffmann.github.io/tiara2600/" />
+	<meta property="og:image" content="https://dirkwhoffmann.github.io/tiara2600/images/preview.jpg" />
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Tiara – Atari 2600 Emulator for macOS" />
+	<meta name="twitter:description" content="Tiara is an Atari 2600 emulator for macOS with a strong focus on compatibility and usability." />
+	<meta name="twitter:image" content="https://dirkwhoffmann.github.io/tiara2600/images/preview.jpg" />
+
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+
+<body class="is-preload">
+	<div id="page-wrapper">
+
+		<!-- Header -->
+		<div id="header">
+
+			<!-- Logo -->
+			<h1><a href="index.html" id="logo">Dirk W. Hoffmann<em> { Tiara2600 }</em></a></h1>
+
+			<!-- Nav -->
+			<nav id="nav">
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="../news.html">News</a></li>
+					<li class="current"><a href="#">Products</a>
+						<ul>
+							<li><a href="../Silicium/index.html">Silicium</a></li>
+							<li class="current"><a href="../Tiara/index.html">Tiara</a></li>
+							<li><a href="../VirtualC64/index.html">VirtualC64</a></li>
+							<li><a href="../vAmiga/index.html">vAmiga</a></li>
+							<li><a href="../Moira/index.html">Moira</a></li>
+							<li><a href="../Peddle/index.html">Peddle</a></li>
+							<li><a href="../RetroVisor/index.html">RetroVisor</a></li>
+							<li><a href="../RetroVault/index.html">RetroVault</a></li>
+							<li><a href="../DeepDrill/index.html">DeepDrill</a></li>
+							<li><a href="../vAmiga/index.html">vAmigaTS</a></li>
+							<li><a href="https://vamiganet.github.io/">vAmiga.net</a></li>
+							<li><a href="https://vamigados.github.io/">vAmiga.dos</a></li>
+						</ul>	
+					</li>
+					<li><a href="../impressum.html">Impressum</a></li>
+				</ul>
+			</nav>
+		</div>
+
+		<!-- Banner -->
+		<section id="banner" style="--banner-img: url('../../Tiara/images/banner.jpg');">
+			<header>
+				<h2><em>Tiara is distributed via the releases page on</em></h2>
+				<a href="https://github.com/dirkwhoffmann/tiara2600/releases" class="button">GitHub</a>
+			</header>
+		</section>
+
+		<!-- Gigantic Heading -->
+		<section class="wrapper style2">
+			<div class="container">
+				<header class="major">
+					<h2>Welcome to the world of friendly emulation!</h2>
+					<p>Say Hello to Tiara</p>
+				</header>
+			</div>
+		</section>
+
+		<!-- Main -->
+		<section class="wrapper style1">
+			<div class="container">
+				<div class="row">
+					<section class="col-6 col-12-narrower">
+						<div class="box post small">
+							<a href="#" class="image left"><img src="images/icon-ti.png" alt="" /></a>
+							<div class="inner">
+								<h3>About</h3>
+								<p>Tiara is an Atari 2600 emulator for macOS, built on the foundations of vAmiga and VirtualC64. It combines accurate emulation with a modern, intuitive interface.</p>
+								<!--<p>Tiara is an Atari 2600 emulator for macOS, built on the architectural foundations of vAmiga and VirtualC64. It recreates the original Atari experience with a high degree of accuracy, while making the platform accessible through a modern, intuitive interface.-->
+								</p>
+							</div>
+						</div>
+
+						<article>								
+								<h3>History</h3>
+
+								<p>Work on Tiara started in late 2026. By that time, my two other emulators, vAmiga and VirtualC64, had reached a stable phase, and I was thinking about adding a third one, just for fun. The natural choice was the Atari 2600. Although I never owned one back in the day, it was the machine on which I played my very first video games as a child. Pac-Man and Pitfall! Simple as these games may seem today, they thrilled me in a way that is hard to explain in the media-saturated world we live in.</p>
+								<p>My journey began with researching some of the finer timing details of the TIA chip. During that process, I came across the <a href="https://github.com/jigo2600/jigo2600">Jigo2600 project</a> on GitHub, which immediately caught my attention. Jigo2600 was not only a fully working Atari emulator but also came with excellent documentation of the Atari hardware. I.e., it covered nearly every aspect of the TIA chip in a remarkably comprehensible way. On top of that, Jigo2600's C++ source code was exceptionally concise, easy to read, and well documented.</p>
+								<p>That settled my plan: Start with the codebase of VirtualC64 and gradually turn it into an Atari 2600 emulator, using Jigo as my guide. Although the project got off to a good start, progress eventually came to a halt when I moved beyond getting simple games to run and started aiming for a high degree of accuracy. As I worked through the increasingly subtle timing details, I noticed that my implementation was gradually converging towards Jigo's original design. This raised a fundamental question: Did it really make sense to maintain a separate core when so much of the work was already following the same path? Distracted by other projects, I eventually pulled the plug and took the repository offline.</p>
+								<p>Two years later, agentic AI entered the picture. Out of curiosity, I showed an AI agent my half-finished emulator alongside Jigo and asked whether we should pick up where I had left off. By then, Silicium, my new emulator platform, was nearing completion, making an Atari 2600 backend a natural addition. To my surprise, the agent pointed out that Tiara was already much closer to being a fully working emulator than I had thought and offered to help finish it. To make a long story short: By the end of that very same day, Tiara was able to run most of the Atari 2600 cartridges ever released.</p>
+								<p>So what exactly is Tiara? Internally, it follows the architectural design patterns established by VirtualC64 and vAmiga. It also uses Peddle, the very same CPU core that powers VirtualC64. However, the implementation of the Atari 2600's custom chips (TIA and RIOT) has strong roots in Jigo. Thus, if Tiara deserves any credit, a significant part of it belongs to the Jigo project. Without Jigo, Tiara would not exist.</p>
+								<p>Today, Tiara comes in two flavors. The first is a stand-alone macOS application, featuring a user interface similar to those of VirtualC64 and vAmiga. The second is a backend for Silicium, my newer, cross-platform emulator platform.</p>
+							</article>		
+
+					</section>
+					<section class="col-6 col-12-narrower">
+						<div class="box post">
+							<a href="#" class="image left"></a>
+							<div class="inner">
+								<h3>Resources &nbsp;</h3>
+								<a href="https://github.com/dirkwhoffmann/tiara2600"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Code</a>
+								<a href="https://github.com/dirkwhoffmann/tiara2600/issues"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Issues</a>
+								<a href="https://github.com/dirkwhoffmann/tiara2600/discussions"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Discussions</a>
+								<a href="docs/index.html"
+								class="button" style="display: inline-block; width: 100%; text-align: left; margin-bottom: 0.75em;"><i class="icon brands fa-github" style="margin-right: 0.25em;"></i> Documentation</a>
+							</div>
+						</div>
+					</section>
+				</div>
+	
+				<!-- Footer -->
+				<div id="footer">
+					
+					<!-- Icons -->
+					<ul class="icons">
+						<li>
+							<a href="https://www.dirkwhoffmann.de" class="icon solid fa-graduation-cap"><span class="label">Homepage</span></a>
+						</li>
+						<li>
+							<a href="https://www.amazon.de/Dirk-W-Hoffmann/e/B004580IPU" class="icon brands fa-amazon"><span class="label">Amazon</span></a>
+						</li>
+						<li>
+							<a href="https://github.com/dirkwhoffmann" class="icon brands fa-github"><span class="label">GitHub</span></a>
+						</li>
+						<li>
+							<a href="https://www.youtube.com/channel/UCk9tUTMPMSQdxhKeeJRpNAA" class="icon brands fa-youtube"><span class="label">Youtube</span></a>
+						</li>	
+						<li>
+							<a href="https://de.wikipedia.org/wiki/Dirk_Hoffmann" class="icon brands fa-wikipedia-w"><span class="label">Wikipedia</span></a>
+						</li>
+					</ul>
+					
+					<!-- Copyright -->
+					<div class="copyright">
+						<ul class="menu">
+							<li>&copy; <a href="http://www.dirkwhoffmann.de">Dirk W. Hoffmann</a></li>
+							<li><a href="../impressum.html">Impressum</a></li>
+							<li><a href="../impressum.html">Datenschutz</a></li>
+							<li><a href="http://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Scripts -->
+				<script src="assets/js/jquery.min.js"></script>
+				<script src="assets/js/jquery.dropotron.min.js"></script>
+				<script src="assets/js/browser.min.js"></script>
+				<script src="assets/js/breakpoints.min.js"></script>
+				<script src="assets/js/util.js"></script>
+				<script src="assets/js/main.js"></script>
+				<script src="https://vc64web.github.io/js/vc64web_player.js"></script>
+
+			</body>
+
+			</html>
